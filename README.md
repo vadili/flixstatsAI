@@ -1,87 +1,87 @@
-# 🎬 FlixStats
+# 🎬 FlixStats AI
 
-FlixStats is a movie analytics dashboard built with **React**, **Tailwind CSS**, and **Recharts**, powered by real-time data from **The Movie Database (TMDB) API**. It provides insights into movie trends, genres, ratings, popularity, and financial performance through interactive data visualizations, all wrapped in a Netflix-inspired dark UI.
+FlixStats AI is a Python-based AI analyst that fetches real-time trending movie data from the **TMDB API** and uses **OpenAI's GPT API** to generate natural language insights on film industry trends — covering genre patterns, audience behavior, rating distributions, and surprising observations.
 
 ---
 
 ## Features
 
-- Interactive Charts
-  - Genre distribution (Pie Chart)
-  - Rating distribution (Bar Chart)
-  - Movie release timeline (Line Chart)
-  - Top 10 movies by popularity (Bar Chart)
-  - Budget vs Revenue ROI analysis (Scatter Plot)
-
-- Key Metrics Dashboard
-  - Total box office revenue
-  - Average movie rating
-  - Total movies analyzed
-  - Top-performing genre
-
-- Movie Data Table
-  - Ratings, popularity, release date, and genres
-
-- Netflix-inspired UI
-  - Dark theme with red highlights
-  - Responsive design using Tailwind CSS
+- Fetches the top 10 trending movies of the week from TMDB in real time
+- Sends structured movie data to OpenAI GPT with a custom prompt
+- Returns AI-generated analysis covering:
+  - Genre trends and market dominance
+  - Audience patterns from popularity and vote data
+  - Rating insights and outliers
+  - One surprising observation from the dataset
+- Clean terminal output with movie list + AI insights
 
 ---
 
 ## Tech Stack
 
-- **Frontend:** React (Vite)
-- **Styling:** Tailwind CSS
-- **Charts:** Recharts
-- **Icons:** lucide-react
-- **API:** The Movie Database (TMDB)
+- **Language:** Python 3
+- **AI:** OpenAI GPT API (`gpt-4o-mini`)
+- **Data:** The Movie Database (TMDB) API
+- **Libraries:** `openai`, `requests`
 
 ---
 
-## Installation & Setup
+## Setup & Installation
 
 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/flixstats.git
-cd flixstats
+git clone https://github.com/vadili/flixstatsAI.git
+cd flixstatsAI
 ```
 
 2. Install dependencies
 ```bash
-npm install
+pip3 install openai requests
 ```
 
-3. Install Tailwind CSS
-```bash
-npm install -D tailwindcss@3 postcss autoprefixer
-npx tailwindcss init -p
+3. Add your API keys in `flixstatsAI.py`
+```python
+TMDB_TOKEN = "your_tmdb_bearer_token"
+OPENAI_API_KEY = "your_openai_api_key"
 ```
 
-4. Run the development server
+4. Run the script
 ```bash
-npm run dev
+python3 flixstatsAI.py
 ```
 
 ---
 
-## Screenshots & Demo
+## Sample Output
 
-Screenshots and demo videos will be added here.
+```
+🎬 FlixStats AI — Fetching trending movies from TMDB...
 
----
+── TOP 10 TRENDING MOVIES THIS WEEK ──
+ 1. Project Hail Mary              ⭐ 8.2  |  Science Fiction, Adventure
+ 2. Michael                        ⭐ 7.6  |  Music, Drama
+ 3. Avatar: Fire and Ash           ⭐ 7.4  |  Science Fiction, Adventure, Fantasy
+...
 
-## Data Source
+── AI-GENERATED INSIGHTS ──
 
-- The Movie Database (TMDB)
-- Movie popularity, ratings, genres, budgets, and revenue data
+1. Genre Trends: Science Fiction and Adventure dominate this week...
+2. Audience Patterns: High vote counts on Project Hail Mary suggest...
+3. Rating Insights: Mortal Kombat II holds a 0.0 rating due to...
+4. Surprising Observation: Hoppers outperforms major franchises in ratings...
+```
 
 ---
 
 ## What This Project Demonstrates
 
-- API integration and data aggregation
-- Data visualization and analytics
-- Clean component-based React architecture
-- Production-ready UI design
-- Real-world dashboard problem solving
+- Hands-on experience calling and prompting LLM APIs (OpenAI GPT)
+- Real-world data pipeline: API fetch → normalization → prompt construction → LLM response parsing
+- Prompt engineering for structured, data-driven AI outputs
+- Python proficiency with REST APIs and JSON data handling
 
+---
+
+## Data Source
+
+- [The Movie Database (TMDB)](https://www.themoviedb.org/)
